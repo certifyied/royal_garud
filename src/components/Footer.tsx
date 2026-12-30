@@ -10,16 +10,19 @@ export function Footer() {
   return (
     <footer className="bg-[#0b1729] text-white">
       <div
-        className={`${wrap} grid gap-9 py-12 sm:grid-cols-2 lg:grid-cols-[1.45fr_1fr_1.1fr_1fr]`}
+        className={`${wrap} grid gap-9 py-12 sm:grid-cols-2 lg:grid-cols-[1.45fr_1fr_1.15fr_1fr]`}
       >
         <div>
           <Link to="/" className="inline-flex min-h-11 items-center">
             <Logo />
           </Link>
           <p className={`mt-4 text-base font-semibold ${gold}`}>Precision That Rises Above.</p>
-          <p className="mt-2 max-w-xs text-sm leading-relaxed text-[#e0e6ef]">
-            An aviation group bringing together education, workforce solutions and institutional
-            development.
+          <p className="mt-1 text-xs italic text-[#cfd7e4]">
+            L’excellence prend son envol. — Excellence takes flight.
+          </p>
+          <p className="mt-3 max-w-xs text-sm leading-relaxed text-[#e0e6ef]">
+            Royal Garud Aviation Ventures Pvt. Ltd. — bridging education, aviation and industry
+            under one unified corporate identity.
           </p>
         </div>
         <div>
@@ -32,6 +35,11 @@ export function Footer() {
                 </Link>
               </li>
             ))}
+            <li>
+              <Link to="/admin" className={footerLink}>
+                Admin Dashboard
+              </Link>
+            </li>
           </ul>
         </div>
         <div>
@@ -54,7 +62,7 @@ export function Footer() {
         <div>
           <h2 className="mb-1 text-base font-bold">Contact</h2>
           <Link to="/contact" className={footerLink}>
-            Enquiry centre{" "}
+            Enquiry Centre{" "}
             <span className="ml-2">
               <Icon name="arrow" size={15} />
             </span>
@@ -75,6 +83,12 @@ export function Footer() {
             </Link>
             <Link to="/terms" className={footerLink}>
               Terms & Conditions
+            </Link>
+            <Link to="/refund-policy" className={footerLink}>
+              Refund & Cancellation
+            </Link>
+            <Link to="/delivery-policy" className={footerLink}>
+              Delivery Policy
             </Link>
           </div>
         </div>

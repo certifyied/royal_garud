@@ -7,3 +7,4 @@ coverage/
 !.env.example
 next-env.d.ts
 .DS_Store
+supabase/backup_before_wipe.*

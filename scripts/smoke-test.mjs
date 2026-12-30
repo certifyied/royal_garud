@@ -4,20 +4,24 @@ import assert from "node:assert/strict";
 const base = process.env.TEST_URL ?? "http://localhost:3000";
 const routes = [
   ["/", "Precision that"],
-  ["/about", "Built for a higher standard."],
+  ["/about", "Precision That Rises Above."],
   ["/divisions", "Three divisions. One group."],
   ["/aviation-academy", "Royal Garud Aviation Academy"],
-  ["/placement-cell", "Royal Garud Placement Cell"],
+  ["/placement-cell", "Royal Garud Aviation Placement Cell"],
   ["/aviation-solutions", "Royal Garud Aviation Solutions"],
-  ["/courses", "Prepare for a career in aviation."],
-  ["/careers", "Take your next step in aviation."],
-  ["/partnerships", "Build aviation capability together."],
+  ["/courses", "Royal Garud Aviation Academy."],
+  ["/careers", "Royal Garud Aviation Placement Cell."],
+  ["/partnerships", "Royal Garud Aviation Solutions."],
   ["/contact", "Student enquiry"],
   ["/contact?type=job-seeker", "Job seeker enquiry"],
   ["/contact?type=employer", "Employer enquiry"],
   ["/contact?type=institution", "Institutional enquiry"],
-  ["/privacy", "Privacy on this site"],
-  ["/terms", "Terms of website use"],
+  ["/privacy", "Data Protection"],
+  ["/terms", "Terms of Platform Use"],
+  ["/refund-policy", "Cancellation Procedures"],
+  ["/delivery-policy", "Programme Delivery"],
+  ["/gallery", "Inside Royal Garud."],
+  ["/admin", "Operations Control."],
 ];
 for (const [route, heading] of routes) {
   const response = await fetch(new URL(route, base));
