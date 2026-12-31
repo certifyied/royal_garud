@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export function Logo() {
   return (
-    <span className="inline-flex items-center gap-3 text-white">
+    <span className="inline-flex shrink-0 items-center gap-2 md:gap-3 text-white">
 
       {/* Royal Garud Logo */}
       <Image
@@ -11,16 +11,17 @@ export function Logo() {
         width={75}
         height={75}
         priority
-        className="h-[50px] w-[50px] md:h-[75px] md:w-[75px] shrink-0 object-contain"
+        className="h-[48px] w-[38px] md:h-[75px] md:w-[75px] shrink-0 object-contain"
       />
 
       {/* Company Name */}
       <span>
-        <span className="block font-display text-[19px] leading-none font-bold tracking-[.11em]">
+        <span className="block whitespace-nowrap font-display text-[15px] sm:text-[17px] md:text-[19px] leading-none font-bold tracking-[.08em] md:tracking-[.11em]">
           ROYAL GARUD
         </span>
 
-        <span className="mt-1 block text-xs font-semibold tracking-[.035em] text-[#e4c78c]">
+        {/* Company Subtitle - Desktop Only */}
+        <span className="hidden lg:block mt-1 whitespace-nowrap text-xs font-semibold tracking-[.035em] text-[#e4c78c]">
           AVIATION VENTURES PVT. LTD.
         </span>
       </span>
